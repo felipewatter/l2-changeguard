@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2] - 2026-12-03
+
+- Documentation alignment and release synchronization; no changes to offline Layer 2 audit rules.
+
 ## [0.1.1] - 2026-11-09
 
 - Maintenance release aligning the package and immutable release tag with the verified `main` revision.
