@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/felipewatter/l2-changeguard/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/l2-changeguard/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
 
-**English documentation:** [README.en.md](README.en.md) · **Autor:** [Felipe Silva](https://github.com/felipewatter) · **Versão:** `0.1.0`
+**English documentation:** [README.en.md](README.en.md) · **Autor:** [Felipe Silva](https://github.com/felipewatter) · **Versão:** [release atual](https://github.com/felipewatter/l2-changeguard/releases/latest)
 
 > **Escopo:** ferramenta local, somente leitura, orientada a snapshots estruturados. **Não acessa switches**, não faz descoberta de rede nem aplica comandos de configuração. Detecta sinais de risco, não comprova que determinado incidente ocorre na rede real.
 
@@ -12,7 +12,7 @@
 
 Mudanças aparentemente simples em portas de switches podem produzir incompatibilidade de VLANs, perda de conectividade, loops de encaminhamento e enfraquecimento de políticas de acesso. Inspecionar manualmente todas as conexões, comparar a configuração anterior e documentar evidências consome tempo e é propenso a falhas. O L2 ChangeGuard fornece **um gate reproduzível antes da mudança**, trabalhando em dados locais e sanitizados.
 
-## Funcionalidades reais (v0.1.0)
+## Funcionalidades reais
 
 | Regra | Risco analisado | Nível |
 |---|---|---|
